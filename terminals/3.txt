@@ -1,0 +1,215 @@
+---
+pid: 14488
+cwd: "C:\Users\marcu\Desktop\Imagine-stories"
+command: "Set-Location \"C:\\Users\\marcu\\Desktop\\Imagine-stories\\backend\"; dotnet run --project src/Api"
+started_at: 2026-06-27T18:34:56.235Z
+running_for_ms: 1645007  
+---
+Using launch settings from src\Api\Properties\launchSettings.json...
+Building...
+C:\Users\marcu\Desktop\Imagine-stories\backend\src\Jobs\ImagineStories.Jobs.csproj : warning NU1903: Package 'Newtonsoft.Json' 11.0.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-5crp-9r3c-p9vr [C:\Users\marcu\Desktop\Imagine-stories\backend\src\Api\ImagineStories.Api.csproj]
+C:\Users\marcu\Desktop\Imagine-stories\backend\src\Api\ImagineStories.Api.csproj : warning NU1903: Package 'SQLitePCLRaw.lib.e_sqlite3' 2.1.11 has a known high severity vulnerability, https://github.com/advisories/GHSA-2m69-gcr7-jv3q
+C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj : warning NU1903: Package 'SQLitePCLRaw.lib.e_sqlite3' 2.1.11 has a known high severity vulnerability, https://github.com/advisories/GHSA-2m69-gcr7-jv3q [C:\Users\marcu\Desktop\Imagine-stories\backend\src\Api\ImagineStories.Api.csproj]
+C:\Users\marcu\Desktop\Imagine-stories\backend\src\Jobs\ImagineStories.Jobs.csproj : warning NU1903: Package 'SQLitePCLRaw.lib.e_sqlite3' 2.1.11 has a known high severity vulnerability, https://github.com/advisories/GHSA-2m69-gcr7-jv3q [C:\Users\marcu\Desktop\Imagine-stories\backend\src\Api\ImagineStories.Api.csproj]
+C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj : warning NU1903: Package 'System.Security.Cryptography.Xml' 9.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-37gx-xxp4-5rgx [C:\Users\marcu\Desktop\Imagine-stories\backend\src\Api\ImagineStories.Api.csproj]
+C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj : warning NU1903: Package 'System.Security.Cryptography.Xml' 9.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-w3x6-4m5h-cxqf [C:\Users\marcu\Desktop\Imagine-stories\backend\src\Api\ImagineStories.Api.csproj]
+C:\Users\marcu\Desktop\Imagine-stories\backend\src\Api\ImagineStories.Api.csproj : warning NU1903: Package 'SQLitePCLRaw.lib.e_sqlite3' 2.1.11 has a known high severity vulnerability, https://github.com/advisories/GHSA-2m69-gcr7-jv3q
+C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj : warning NU1903: Package 'SQLitePCLRaw.lib.e_sqlite3' 2.1.11 has a known high severity vulnerability, https://github.com/advisories/GHSA-2m69-gcr7-jv3q
+C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj : warning NU1903: Package 'System.Security.Cryptography.Xml' 9.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-37gx-xxp4-5rgx
+C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj : warning NU1903: Package 'System.Security.Cryptography.Xml' 9.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-w3x6-4m5h-cxqf
+C:\Users\marcu\Desktop\Imagine-stories\backend\src\Jobs\ImagineStories.Jobs.csproj : warning NU1903: Package 'Newtonsoft.Json' 11.0.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-5crp-9r3c-p9vr
+C:\Users\marcu\Desktop\Imagine-stories\backend\src\Jobs\ImagineStories.Jobs.csproj : warning NU1903: Package 'SQLitePCLRaw.lib.e_sqlite3' 2.1.11 has a known high severity vulnerability, https://github.com/advisories/GHSA-2m69-gcr7-jv3q
+dbug: Microsoft.Extensions.Hosting.Internal.Host[1]
+      Hosting starting
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[63]
+      User profile is available. Using 'C:\Users\marcu\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+warn: Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[16]
+      The WebRootPath was not found: C:\Users\marcu\Desktop\Imagine-stories\backend\src\Api\wwwroot. Static files may be unavailable.
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5080
+info: Hangfire.BackgroundJobServer[0]
+      Starting Hangfire Server using job storage: 'Database path: Data Source=hangfire.db,  prefix: hangfire'
+info: Hangfire.BackgroundJobServer[0]
+      Using the following options for Hangfire Server:
+          Worker count: 2
+          Listening queues: 'default'
+          Shutdown timeout: 00:00:15
+          Schedule polling interval: 00:00:15
+dbug: Hangfire.Processing.BackgroundExecution[0]
+      Execution loop BackgroundServerProcess:74a97d9e has started in 2,4141 ms
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: C:\Users\marcu\Desktop\Imagine-stories\backend\src\Api
+dbug: Microsoft.Extensions.Hosting.Internal.Host[2]
+      Hosting started
+info: Hangfire.Server.BackgroundServerProcess[0]
+      Server desktop-4c7fiad:6404:a36b1d0e successfully announced in 47,8629 ms
+dbug: Hangfire.Processing.BackgroundExecution[0]
+      Execution loop ServerHeartbeatProcess:b6b7c4b3 has started in 0,9051 ms
+info: Hangfire.Server.BackgroundServerProcess[0]
+      Server desktop-4c7fiad:6404:a36b1d0e is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+dbug: Hangfire.Processing.BackgroundExecution[0]
+      Execution loop ServerWatchdog:39f1008d has started in 0,336 ms
+dbug: Hangfire.Processing.BackgroundExecution[0]
+      Execution loop ServerJobCancellationWatcher:2242c5f9 has started in 0,1701 ms
+dbug: Hangfire.Processing.BackgroundExecution[0]
+      Execution loop ExpirationManager:e62864ac has started in 0,2605 ms
+dbug: Hangfire.Processing.BackgroundExecution[0]
+      Execution loop CountersAggregator:34afbcb4 has started in 0,1813 ms
+dbug: Hangfire.Processing.BackgroundExecution[0]
+      Execution loop Worker:79744615 has started in 0,1641 ms
+dbug: Hangfire.Processing.BackgroundExecution[0]
+      Execution loop Worker:8ff636b6 has started in 0,3253 ms
+dbug: Hangfire.Processing.BackgroundExecution[0]
+      Execution loop DelayedJobScheduler:cf746156 has started in 0,2853 ms
+info: Hangfire.Server.BackgroundServerProcess[0]
+      Server desktop-4c7fiad:6404:a36b1d0e all the dispatchers started
+dbug: Hangfire.Processing.BackgroundExecution[0]
+      Execution loop RecurringJobScheduler:9f0e1a52 has started in 0,2665 ms
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Removing outdated records from the 'AggregatedCounter' table...
+dbug: Hangfire.Storage.SQLite.CountersAggregator[0]
+      Aggregating records in 'Counter' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Outdated records removed from the 'AggregatedCounter' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Removing outdated records from the 'Counter' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Outdated records removed from the 'Counter' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Removing outdated records from the 'Job' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Outdated records removed from the 'Job' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Removing outdated records from the 'List' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Outdated records removed from the 'List' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Removing outdated records from the 'Set' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Outdated records removed from the 'Set' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Removing outdated records from the 'Hash' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Outdated records removed from the 'Hash' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Removing outdated records from the 'State' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Outdated records removed from the 'State' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Removing outdated records from the 'JobParameter' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Outdated records removed from the 'JobParameter' table...
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5080/api/auth/register - application/json;+charset=utf-8 53
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: POST /api/auth/register'
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]
+      Setting HTTP status code 200.
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]
+      Writing value of type 'AuthResponse' as Json.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: POST /api/auth/register'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5080/api/auth/register - 200 - application/json;+charset=utf-8 428.3811ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5080/api/stories - application/json;+charset=utf-8 115
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: POST /api/stories/'
+info: Microsoft.AspNetCore.Http.Result.CreatedResult[1]
+      Setting HTTP status code 201.
+info: Microsoft.AspNetCore.Http.Result.CreatedResult[3]
+      Writing value of type '<>f__AnonymousType2`2' as Json.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: POST /api/stories/'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5080/api/stories - 201 - application/json;+charset=utf-8 272.9729ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5080/api/stories/8de6f368-700b-4063-baa5-b0106c536ab8 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: GET /api/stories/{storyId:guid}'
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]
+      Setting HTTP status code 200.
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]
+      Writing value of type 'StoryDetailResponse' as Json.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: GET /api/stories/{storyId:guid}'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5080/api/stories/8de6f368-700b-4063-baa5-b0106c536ab8 - 200 - application/json;+charset=utf-8 22.0038ms
+warn: ImagineStories.Infrastructure.Generation.DevLlmStoryGenerator[0]
+      Använder DevLlmStoryGenerator — sätt Llm:ApiKey för riktig generering.
+info: ImagineStories.Jobs.Processors.TextGenerationProcessor[0]
+      Textgenerering klar för story 8de6f368-700b-4063-baa5-b0106c536ab8, kostnad ~0.0050 USD
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5080/api/auth/login - application/json 53
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: POST /api/auth/login'
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]
+      Setting HTTP status code 200.
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]
+      Writing value of type 'AuthResponse' as Json.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: POST /api/auth/login'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5080/api/auth/login - 200 - application/json;+charset=utf-8 177.6439ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5080/api/stories/8de6f368-700b-4063-baa5-b0106c536ab8 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: GET /api/stories/{storyId:guid}'
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]
+      Setting HTTP status code 200.
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]
+      Writing value of type 'StoryDetailResponse' as Json.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: GET /api/stories/{storyId:guid}'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5080/api/stories/8de6f368-700b-4063-baa5-b0106c536ab8 - 200 - application/json;+charset=utf-8 7.4221ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5080/api/auth/login - application/json 53
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: POST /api/auth/login'
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]
+      Setting HTTP status code 200.
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]
+      Writing value of type 'AuthResponse' as Json.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: POST /api/auth/login'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5080/api/auth/login - 200 - application/json;+charset=utf-8 156.0677ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5080/api/voices - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: GET /api/voices/'
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]
+      Setting HTTP status code 200.
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]
+      Writing value of type 'ListSelectIterator`2' as Json.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: GET /api/voices/'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5080/api/voices - 200 - application/json;+charset=utf-8 9.3502ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:5080/api/stories/8de6f368-700b-4063-baa5-b0106c536ab8/generate-audio - application/json 57
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: POST /api/stories/{storyId:guid}/generate-audio'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: POST /api/stories/{storyId:guid}/generate-audio'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:5080/api/stories/8de6f368-700b-4063-baa5-b0106c536ab8/generate-audio - 400 - application/json;+charset=utf-8 27.8070ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:5080/api/stories/8de6f368-700b-4063-baa5-b0106c536ab8 - - -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'HTTP: GET /api/stories/{storyId:guid}'
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]
+      Setting HTTP status code 200.
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]
+      Writing value of type 'StoryDetailResponse' as Json.
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'HTTP: GET /api/stories/{storyId:guid}'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:5080/api/stories/8de6f368-700b-4063-baa5-b0106c536ab8 - 200 - application/json;+charset=utf-8 4.6503ms
+dbug: Hangfire.Server.ServerHeartbeatProcess[0]
+      Server desktop-4c7fiad:6404:a36b1d0e heartbeat successfully sent

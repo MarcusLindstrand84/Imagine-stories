@@ -1,0 +1,49 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+[Dd]ebug/
+[Rr]elease/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# SQLite (utveckling)
+*.db
+*.db-shm
+*.db-wal
+hangfire.db*
+
+# Genererade ljudfiler (dev)
+backend/src/Api/wwwroot/audio/
+
+# IDE
+.vs/
+.idea/
+*.swp
+*~
+
+# Node (frontend — steg 5)
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+appsettings.*.local.json
+secrets.json
+*.pfx
+
+# Logs
+logs/
+*.log

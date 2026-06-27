@@ -1,0 +1,348 @@
+Reference `..\Domain\ImagineStories.Domain.csproj` added to the project.
+Reference `..\Application\ImagineStories.Application.csproj` added to the project.
+Reference `..\Domain\ImagineStories.Domain.csproj` added to the project.
+Reference `..\Application\ImagineStories.Application.csproj` added to the project.
+Reference `..\Domain\ImagineStories.Domain.csproj` added to the project.
+Reference `..\Infrastructure\ImagineStories.Infrastructure.csproj` added to the project.
+Reference `..\Application\ImagineStories.Application.csproj` added to the project.
+Reference `..\Infrastructure\ImagineStories.Infrastructure.csproj` added to the project.
+Reference `..\Jobs\ImagineStories.Jobs.csproj` added to the project.
+info : X.509 certificate chain validation will use the default trust store selected by .NET for code signing.
+info : X.509 certificate chain validation will use the default trust store selected by .NET for timestamping.
+info : Adding PackageReference for package 'Microsoft.EntityFrameworkCore' into project 'src/Infrastructure/ImagineStories.Infrastructure.csproj'.
+info : Restoring packages for C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj...
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore/index.json 37ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore/10.0.0/microsoft.entityframeworkcore.10.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore/10.0.0/microsoft.entityframeworkcore.10.0.0.nupkg 27ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.abstractions/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.analyzers/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.caching.memory/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.abstractions/index.json 24ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.abstractions/10.0.0/microsoft.entityframeworkcore.abstractions.10.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.analyzers/index.json 52ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.analyzers/10.0.0/microsoft.entityframeworkcore.analyzers.10.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.abstractions/10.0.0/microsoft.entityframeworkcore.abstractions.10.0.0.nupkg 44ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.analyzers/10.0.0/microsoft.entityframeworkcore.analyzers.10.0.0.nupkg 27ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.caching.memory/index.json 83ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging/index.json 83ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.caching.memory/10.0.0/microsoft.extensions.caching.memory.10.0.0.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging/10.0.0/microsoft.extensions.logging.10.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.caching.memory/10.0.0/microsoft.extensions.caching.memory.10.0.0.nupkg 22ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging/10.0.0/microsoft.extensions.logging.10.0.0.nupkg 22ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.caching.abstractions/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging.abstractions/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencyinjection.abstractions/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.primitives/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.options/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencyinjection/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging.abstractions/index.json 18ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.primitives/index.json 18ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging.abstractions/10.0.0/microsoft.extensions.logging.abstractions.10.0.0.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.primitives/10.0.0/microsoft.extensions.primitives.10.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.options/index.json 54ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencyinjection/index.json 52ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.caching.abstractions/index.json 60ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.options/10.0.0/microsoft.extensions.options.10.0.0.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencyinjection/10.0.0/microsoft.extensions.dependencyinjection.10.0.0.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.caching.abstractions/10.0.0/microsoft.extensions.caching.abstractions.10.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging.abstractions/10.0.0/microsoft.extensions.logging.abstractions.10.0.0.nupkg 53ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.primitives/10.0.0/microsoft.extensions.primitives.10.0.0.nupkg 60ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.options/10.0.0/microsoft.extensions.options.10.0.0.nupkg 68ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencyinjection/10.0.0/microsoft.extensions.dependencyinjection.10.0.0.nupkg 127ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.caching.abstractions/10.0.0/microsoft.extensions.caching.abstractions.10.0.0.nupkg 132ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencyinjection.abstractions/index.json 199ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencyinjection.abstractions/10.0.0/microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencyinjection.abstractions/10.0.0/microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg 26ms
+info : Installed Microsoft.EntityFrameworkCore.Analyzers 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.entityframeworkcore.analyzers\10.0.0 with content hash TxHQq0kn0tpYs2ljeRl8jtmWk720B0nteqI6mAZM77HWJpYT9Zj8SkkBBlj8K3Yeq18a6NBjz6YutE+shEk4Ag==.
+info : Installed Microsoft.EntityFrameworkCore.Abstractions 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.entityframeworkcore.abstractions\10.0.0 with content hash C+TT9k7f1GQ8agOfV512K9iwrzi76RXVSDiLx+iWC9pz3QhEpSF1Dyk+FpVvd8ULQ+rqymfM8KQ7g48ttQVyMg==.
+info : Installed Microsoft.EntityFrameworkCore 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.entityframeworkcore\10.0.0 with content hash hHa2amRjMyBLUH/KTML6FgIAhZ0VFYkhCKwWEax0rO6iNeM1P5MflyeQLE5dniSIOZHc3Oqyv5UIyTFO4e1Auw==.
+info : Installed Microsoft.Extensions.Primitives 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.extensions.primitives\10.0.0 with content hash inRnbpCS0nwO/RuoZIAqxQUuyjaknOOnCEZB55KSMMjRhl0RQDttSmLSGsUJN3RQ3ocf5NDLFd2mOQViHqMK5w==.
+info : Installed Microsoft.Extensions.Caching.Memory 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.extensions.caching.memory\10.0.0 with content hash krK19MKp0BNiR9rpBDW7PKSrTMLVlifS9am3CVc4O1Jq6GWz0o4F+sw5OSL4L3mVd56W8l6JRgghUa2KB51vOw==.
+info : Installed Microsoft.Extensions.Caching.Abstractions 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.extensions.caching.abstractions\10.0.0 with content hash Zcoy6H9mSoGyvr7UvlGokEZrlZkcPCICPZr8mCsSt9U/N8eeCwCXwKF5bShdA66R0obxBCwP4AxomQHvVkC/uA==.
+info : Installed Microsoft.Extensions.Logging 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.extensions.logging\10.0.0 with content hash BStFkd5CcnEtarlcgYDBcFzGYCuuNMzPs02wN3WBsOFoYIEmYoUdAiU+au6opzoqfTYJsMTW00AeqDdnXH2CvA==.
+info : Installed Microsoft.Extensions.DependencyInjection 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.extensions.dependencyinjection\10.0.0 with content hash f0RBabswJq+gRu5a+hWIobrLWiUYPKMhCD9WO3sYBAdSy3FFH14LMvLVFZc2kPSCimBLxSuitUhsd6tb0TAY6A==.
+info : Installed Microsoft.Extensions.DependencyInjection.Abstractions 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.extensions.dependencyinjection.abstractions\10.0.0 with content hash L3AdmZ1WOK4XXT5YFPEwyt0ep6l8lGIPs7F5OOBZc77Zqeo01Of7XXICy47628sdVl0v/owxYJTe86DTgFwKCA==.
+info : Installed Microsoft.Extensions.Options 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.extensions.options\10.0.0 with content hash 8oCAgXOow5XDrY9HaXX1QmH3ORsyZO/ANVHBlhLyCeWTH5Sg4UuqZeOTWJi6484M+LqSx0RqQXDJtdYy2BNiLQ==.
+info : Installed Microsoft.Extensions.Logging.Abstractions 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.extensions.logging.abstractions\10.0.0 with content hash FU/IfjDfwaMuKr414SSQNTIti/69bHEMb+QKrskRb26oVqpx3lNFXMjs/RC9ZUuhBhcwDM2BwOgoMw+PZ+beqQ==.
+info :   GET https://api.nuget.org/v3/vulnerabilities/index.json
+info :   OK https://api.nuget.org/v3/vulnerabilities/index.json 19ms
+info :   GET https://api.nuget.org/v3-vulnerabilities/2026.06.26.23.58.15/vulnerability.base.json
+info :   GET https://api.nuget.org/v3-vulnerabilities/2026.06.26.23.58.15/2026.06.27.11.58.17/vulnerability.update.json
+info :   OK https://api.nuget.org/v3-vulnerabilities/2026.06.26.23.58.15/vulnerability.base.json 20ms
+info :   OK https://api.nuget.org/v3-vulnerabilities/2026.06.26.23.58.15/2026.06.27.11.58.17/vulnerability.update.json 20ms
+info : Package 'Microsoft.EntityFrameworkCore' is compatible with all the specified frameworks in project 'src/Infrastructure/ImagineStories.Infrastructure.csproj'.
+info : PackageReference for package 'Microsoft.EntityFrameworkCore' version '10.0.0' added to file 'C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj'.
+info : Generating MSBuild file C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\obj\ImagineStories.Infrastructure.csproj.nuget.g.props.
+info : Generating MSBuild file C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\obj\ImagineStories.Infrastructure.csproj.nuget.g.targets.
+info : Writing assets file to disk. Path: C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\obj\project.assets.json
+log  : Restored C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj (in 2,24 sec).
+info : X.509 certificate chain validation will use the default trust store selected by .NET for code signing.
+info : X.509 certificate chain validation will use the default trust store selected by .NET for timestamping.
+info : Adding PackageReference for package 'Microsoft.EntityFrameworkCore.Sqlite' into project 'src/Infrastructure/ImagineStories.Infrastructure.csproj'.
+info : Restoring packages for C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj...
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.sqlite/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.sqlite/index.json 260ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.sqlite/10.0.0/microsoft.entityframeworkcore.sqlite.10.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.sqlite/10.0.0/microsoft.entityframeworkcore.sqlite.10.0.0.nupkg 24ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.sqlite.core/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/sqlitepclraw.bundle_e_sqlite3/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.configuration.abstractions/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/sqlitepclraw.core/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencymodel/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.configuration.abstractions/index.json 65ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.configuration.abstractions/10.0.0/microsoft.extensions.configuration.abstractions.10.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencymodel/index.json 66ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencymodel/10.0.0/microsoft.extensions.dependencymodel.10.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.configuration.abstractions/10.0.0/microsoft.extensions.configuration.abstractions.10.0.0.nupkg 29ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencymodel/10.0.0/microsoft.extensions.dependencymodel.10.0.0.nupkg 27ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.sqlite.core/index.json 139ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.sqlite.core/10.0.0/microsoft.entityframeworkcore.sqlite.core.10.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.sqlite.core/10.0.0/microsoft.entityframeworkcore.sqlite.core.10.0.0.nupkg 26ms
+info :   OK https://api.nuget.org/v3-flatcontainer/sqlitepclraw.core/index.json 180ms
+info :   GET https://api.nuget.org/v3-flatcontainer/sqlitepclraw.core/2.1.11/sqlitepclraw.core.2.1.11.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.data.sqlite.core/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.relational/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/sqlitepclraw.core/2.1.11/sqlitepclraw.core.2.1.11.nupkg 25ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.data.sqlite.core/index.json 37ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.data.sqlite.core/10.0.0/microsoft.data.sqlite.core.10.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.data.sqlite.core/10.0.0/microsoft.data.sqlite.core.10.0.0.nupkg 21ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.relational/index.json 134ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.relational/10.0.0/microsoft.entityframeworkcore.relational.10.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.relational/10.0.0/microsoft.entityframeworkcore.relational.10.0.0.nupkg 26ms
+info :   OK https://api.nuget.org/v3-flatcontainer/sqlitepclraw.bundle_e_sqlite3/index.json 406ms
+info :   GET https://api.nuget.org/v3-flatcontainer/sqlitepclraw.bundle_e_sqlite3/2.1.11/sqlitepclraw.bundle_e_sqlite3.2.1.11.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/sqlitepclraw.bundle_e_sqlite3/2.1.11/sqlitepclraw.bundle_e_sqlite3.2.1.11.nupkg 25ms
+info :   GET https://api.nuget.org/v3-flatcontainer/sqlitepclraw.provider.e_sqlite3/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/sqlitepclraw.lib.e_sqlite3/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/sqlitepclraw.provider.e_sqlite3/index.json 33ms
+info :   OK https://api.nuget.org/v3-flatcontainer/sqlitepclraw.lib.e_sqlite3/index.json 35ms
+info :   GET https://api.nuget.org/v3-flatcontainer/sqlitepclraw.provider.e_sqlite3/2.1.11/sqlitepclraw.provider.e_sqlite3.2.1.11.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/sqlitepclraw.lib.e_sqlite3/2.1.11/sqlitepclraw.lib.e_sqlite3.2.1.11.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/sqlitepclraw.provider.e_sqlite3/2.1.11/sqlitepclraw.provider.e_sqlite3.2.1.11.nupkg 22ms
+info :   OK https://api.nuget.org/v3-flatcontainer/sqlitepclraw.lib.e_sqlite3/2.1.11/sqlitepclraw.lib.e_sqlite3.2.1.11.nupkg 22ms
+info : Installed Microsoft.EntityFrameworkCore.Sqlite 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.entityframeworkcore.sqlite\10.0.0 with content hash nukHe+yBlhitLUUtkanay7zTbHwtcIh/U5PfmwzZJJTCqui9h2Mt+Gifc9ZjJR7QIuE0zgNQQJaI8+eFxkBaEQ==.
+info : Installed Microsoft.EntityFrameworkCore.Sqlite.Core 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.entityframeworkcore.sqlite.core\10.0.0 with content hash VThKv9UqVxFEuuHvjAgMwy6ZFCeKJXOH+ISAR4IMuwlkozv26ptZhr09+6YxWrWwSR/Sinp8BxQ7qePCJFSALQ==.
+info : Installed Microsoft.Data.Sqlite.Core 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.data.sqlite.core\10.0.0 with content hash wPKG/Ym6tSMCo06UOZXzVfeFGzawnOZrTba/R3PfK+RhNuNELZ9I7nFns4WGTtv2kKlrlmmErgJ+kgTXHaNdHg==.
+info : Installed Microsoft.EntityFrameworkCore.Relational 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.entityframeworkcore.relational\10.0.0 with content hash A3MX1ee7RDxWCUdx/KqP+74fbksz0UIhkVZh56YHvbPkEKsffCXgHU3LGkRDwqR/MrBNWLCWC/IVX79tzM30ZA==.
+info : Installed Microsoft.Extensions.Configuration.Abstractions 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.extensions.configuration.abstractions\10.0.0 with content hash d2kDKnCsJvY7mBVhcjPSp9BkJk48DsaHPg5u+Oy4f8XaOqnEedRy/USyvnpHL92wpJ6DrTPy7htppUUzskbCXQ==.
+info : Installed Microsoft.Extensions.DependencyModel 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.extensions.dependencymodel\10.0.0 with content hash RFYJR7APio/BiqdQunRq6DB+nDB6nc2qhHr77mlvZ0q0BT8PubMXN7XicmfzCbrDE/dzhBnUKBRXLTcqUiZDGg==.
+info : Installed SQLitePCLRaw.core 2.1.11 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\sqlitepclraw.core\2.1.11 with content hash PK0GLFkfhZzLQeR3PJf71FmhtHox+U3vcY6ZtswoMjrefkB9k6ErNJEnwXqc5KgXDSjige2XXrezqS39gkpQKA==.
+info : Installed SQLitePCLRaw.provider.e_sqlite3 2.1.11 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\sqlitepclraw.provider.e_sqlite3\2.1.11 with content hash Y/0ZkR+r0Cg3DQFuCl1RBnv/tmxpIZRU3HUvelPw6MVaKHwYYR8YNvgs0vuNuXCMvlyJ+Fh88U1D4tah1tt6qw==.
+info : Installed SQLitePCLRaw.bundle_e_sqlite3 2.1.11 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\sqlitepclraw.bundle_e_sqlite3\2.1.11 with content hash DC4nA7yWnf4UZdgJDF+9Mus4/cb0Y3Sfgi3gDnAoKNAIBwzkskNAbNbyu+u4atT0ruVlZNJfwZmwiEwE5oz9LQ==.
+info : Installed SQLitePCLRaw.lib.e_sqlite3 2.1.11 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\sqlitepclraw.lib.e_sqlite3\2.1.11 with content hash Ev2ytaXiOlWZ4b3R67GZBsemTINslLD1DCJr2xiacpn4tbapu0Q4dHEzSvZSMnVWeE5nlObU3VZN2p81q3XOYQ==.
+info :   CACHE https://api.nuget.org/v3/vulnerabilities/index.json
+info :   CACHE https://api.nuget.org/v3-vulnerabilities/2026.06.26.23.58.15/vulnerability.base.json
+info :   CACHE https://api.nuget.org/v3-vulnerabilities/2026.06.26.23.58.15/2026.06.27.11.58.17/vulnerability.update.json
+warn : NU1903: Package 'SQLitePCLRaw.lib.e_sqlite3' 2.1.11 has a known high severity vulnerability, https://github.com/advisories/GHSA-2m69-gcr7-jv3q
+info : Package 'Microsoft.EntityFrameworkCore.Sqlite' is compatible with all the specified frameworks in project 'src/Infrastructure/ImagineStories.Infrastructure.csproj'.
+info : PackageReference for package 'Microsoft.EntityFrameworkCore.Sqlite' version '10.0.0' added to file 'C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj'.
+info : Generating MSBuild file C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\obj\ImagineStories.Infrastructure.csproj.nuget.g.targets.
+info : Writing assets file to disk. Path: C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\obj\project.assets.json
+log  : Restored C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj (in 2,33 sec).
+info : X.509 certificate chain validation will use the default trust store selected by .NET for code signing.
+info : X.509 certificate chain validation will use the default trust store selected by .NET for timestamping.
+info : Adding PackageReference for package 'Npgsql.EntityFrameworkCore.PostgreSQL' into project 'src/Infrastructure/ImagineStories.Infrastructure.csproj'.
+info : Restoring packages for C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj...
+info :   GET https://api.nuget.org/v3-flatcontainer/npgsql.entityframeworkcore.postgresql/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/npgsql.entityframeworkcore.postgresql/index.json 165ms
+info :   GET https://api.nuget.org/v3-flatcontainer/npgsql.entityframeworkcore.postgresql/10.0.0/npgsql.entityframeworkcore.postgresql.10.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/npgsql.entityframeworkcore.postgresql/10.0.0/npgsql.entityframeworkcore.postgresql.10.0.0.nupkg 25ms
+info :   GET https://api.nuget.org/v3-flatcontainer/npgsql/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/npgsql/index.json 38ms
+info :   GET https://api.nuget.org/v3-flatcontainer/npgsql/10.0.0/npgsql.10.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/npgsql/10.0.0/npgsql.10.0.0.nupkg 23ms
+info : Installed Npgsql.EntityFrameworkCore.PostgreSQL 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\npgsql.entityframeworkcore.postgresql\10.0.0 with content hash E2+uSWxSB8LdsUVwPaqRWOcGOP92biry2JEwc0KJMdLJF+aZdczeIdEXVwEyv4nSVMQJH0o8tLhyAMiR6VF0lw==.
+info : Installed Npgsql 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\npgsql\10.0.0 with content hash xZAYhPOU2rUIFpV48xsqhCx9vXs6Y+0jX2LCoSEfDFYMw9jtAOUk3iQsCnDLrFIv9NT3JGMihn7nnuZsPKqJmA==.
+info :   CACHE https://api.nuget.org/v3/vulnerabilities/index.json
+info :   CACHE https://api.nuget.org/v3-vulnerabilities/2026.06.26.23.58.15/vulnerability.base.json
+info :   CACHE https://api.nuget.org/v3-vulnerabilities/2026.06.26.23.58.15/2026.06.27.11.58.17/vulnerability.update.json
+warn : NU1903: Package 'SQLitePCLRaw.lib.e_sqlite3' 2.1.11 has a known high severity vulnerability, https://github.com/advisories/GHSA-2m69-gcr7-jv3q
+info : Package 'Npgsql.EntityFrameworkCore.PostgreSQL' is compatible with all the specified frameworks in project 'src/Infrastructure/ImagineStories.Infrastructure.csproj'.
+info : PackageReference for package 'Npgsql.EntityFrameworkCore.PostgreSQL' version '10.0.0' added to file 'C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj'.
+info : Generating MSBuild file C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\obj\ImagineStories.Infrastructure.csproj.nuget.g.targets.
+info : Writing assets file to disk. Path: C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\obj\project.assets.json
+log  : Restored C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj (in 810 ms).
+info : X.509 certificate chain validation will use the default trust store selected by .NET for code signing.
+info : X.509 certificate chain validation will use the default trust store selected by .NET for timestamping.
+info : Adding PackageReference for package 'Microsoft.EntityFrameworkCore.Design' into project 'src/Infrastructure/ImagineStories.Infrastructure.csproj'.
+info : Restoring packages for C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj...
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.design/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.design/index.json 319ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.design/10.0.0/microsoft.entityframeworkcore.design.10.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.entityframeworkcore.design/10.0.0/microsoft.entityframeworkcore.design.10.0.0.nupkg 22ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.csharp.workspaces/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.workspaces.msbuild/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.build.tasks.core/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.build.utilities.core/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.build.framework/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.csharp/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.csharp.workspaces/index.json 31ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.csharp.workspaces/4.14.0/microsoft.codeanalysis.csharp.workspaces.4.14.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.workspaces.msbuild/index.json 63ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.workspaces.msbuild/4.14.0/microsoft.codeanalysis.workspaces.msbuild.4.14.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.build.framework/index.json 77ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.build.framework/17.14.28/microsoft.build.framework.17.14.28.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.workspaces.msbuild/4.14.0/microsoft.codeanalysis.workspaces.msbuild.4.14.0.nupkg 18ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.csharp/index.json 81ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.csharp.workspaces/4.14.0/microsoft.codeanalysis.csharp.workspaces.4.14.0.nupkg 56ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.csharp/4.14.0/microsoft.codeanalysis.csharp.4.14.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.build.framework/17.14.28/microsoft.build.framework.17.14.28.nupkg 24ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.csharp/4.14.0/microsoft.codeanalysis.csharp.4.14.0.nupkg 26ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.build.utilities.core/index.json 138ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.build.utilities.core/17.14.28/microsoft.build.utilities.core.17.14.28.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.build.tasks.core/index.json 176ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.build.tasks.core/17.14.28/microsoft.build.tasks.core.17.14.28.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.build.utilities.core/17.14.28/microsoft.build.utilities.core.17.14.28.nupkg 55ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.build.tasks.core/17.14.28/microsoft.build.tasks.core.17.14.28.nupkg 32ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.common/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.workspaces.common/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.build/index.json
+info :   CACHE https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.build.tasks.core/17.7.2/microsoft.build.tasks.core.17.7.2.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.build.framework/17.7.2/microsoft.build.framework.17.7.2.nupkg
+info :   CACHE https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencyinjection/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.build.utilities.core/17.7.2/microsoft.build.utilities.core.17.7.2.nupkg
+info :   CACHE https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging.abstractions/index.json
+info :   CACHE https://api.nuget.org/v3-flatcontainer/microsoft.extensions.options/index.json
+info :   CACHE https://api.nuget.org/v3-flatcontainer/microsoft.extensions.primitives/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/system.codedom/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging/9.0.0/microsoft.extensions.logging.9.0.0.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencyinjection/9.0.0/microsoft.extensions.dependencyinjection.9.0.0.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/system.diagnostics.eventlog/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/system.resources.extensions/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging.abstractions/9.0.0/microsoft.extensions.logging.abstractions.9.0.0.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.primitives/9.0.0/microsoft.extensions.primitives.9.0.0.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.extensions.options/9.0.0/microsoft.extensions.options.9.0.0.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/system.security.cryptography.pkcs/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/system.security.cryptography.xml/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/system.security.permissions/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/system.windows.extensions/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.workspaces.common/index.json 20ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.workspaces.common/4.14.0/microsoft.codeanalysis.workspaces.common.4.14.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.build.tasks.core/17.7.2/microsoft.build.tasks.core.17.7.2.nupkg 21ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.common/index.json 27ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.common/4.14.0/microsoft.codeanalysis.common.4.14.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.build/index.json 36ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.build/17.7.2/microsoft.build.17.7.2.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.build.framework/17.7.2/microsoft.build.framework.17.7.2.nupkg 43ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.build.utilities.core/17.7.2/microsoft.build.utilities.core.17.7.2.nupkg 120ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.options/9.0.0/microsoft.extensions.options.9.0.0.nupkg 210ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.diagnostics.eventlog/index.json 211ms
+info :   GET https://api.nuget.org/v3-flatcontainer/system.diagnostics.eventlog/9.0.0/system.diagnostics.eventlog.9.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging.abstractions/9.0.0/microsoft.extensions.logging.abstractions.9.0.0.nupkg 226ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.codedom/index.json 260ms
+info :   GET https://api.nuget.org/v3-flatcontainer/system.codedom/7.0.0/system.codedom.7.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.common/4.14.0/microsoft.codeanalysis.common.4.14.0.nupkg 336ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.build/17.7.2/microsoft.build.17.7.2.nupkg 362ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.dependencyinjection/9.0.0/microsoft.extensions.dependencyinjection.9.0.0.nupkg 538ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.security.cryptography.pkcs/index.json 673ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.security.permissions/index.json 671ms
+info :   GET https://api.nuget.org/v3-flatcontainer/system.security.cryptography.pkcs/7.0.2/system.security.cryptography.pkcs.7.0.2.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/system.security.permissions/9.0.0/system.security.permissions.9.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/system.codedom/7.0.0/system.codedom.7.0.0.nupkg 565ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.diagnostics.eventlog/9.0.0/system.diagnostics.eventlog.9.0.0.nupkg 626ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.windows.extensions/index.json 1047ms
+info :   GET https://api.nuget.org/v3-flatcontainer/system.windows.extensions/9.0.0/system.windows.extensions.9.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.logging/9.0.0/microsoft.extensions.logging.9.0.0.nupkg 1058ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.extensions.primitives/9.0.0/microsoft.extensions.primitives.9.0.0.nupkg 1071ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.resources.extensions/index.json 1077ms
+info :   GET https://api.nuget.org/v3-flatcontainer/system.resources.extensions/9.0.0/system.resources.extensions.9.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.codeanalysis.workspaces.common/4.14.0/microsoft.codeanalysis.workspaces.common.4.14.0.nupkg 1075ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.security.cryptography.xml/index.json 1088ms
+info :   GET https://api.nuget.org/v3-flatcontainer/system.security.cryptography.xml/7.0.1/system.security.cryptography.xml.7.0.1.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/system.security.cryptography.pkcs/7.0.2/system.security.cryptography.pkcs.7.0.2.nupkg 473ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.security.permissions/9.0.0/system.security.permissions.9.0.0.nupkg 474ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.windows.extensions/9.0.0/system.windows.extensions.9.0.0.nupkg 291ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.security.cryptography.xml/7.0.1/system.security.cryptography.xml.7.0.1.nupkg 270ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.resources.extensions/9.0.0/system.resources.extensions.9.0.0.nupkg 303ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.net.stringtools/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/system.codedom/9.0.0/system.codedom.9.0.0.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/system.security.cryptography.pkcs/9.0.0/system.security.cryptography.pkcs.9.0.0.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/system.formats.nrbf/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/system.security.cryptography.xml/9.0.0/system.security.cryptography.xml.9.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/system.security.cryptography.xml/9.0.0/system.security.cryptography.xml.9.0.0.nupkg 23ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.codedom/9.0.0/system.codedom.9.0.0.nupkg 69ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.security.cryptography.pkcs/9.0.0/system.security.cryptography.pkcs.9.0.0.nupkg 72ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.net.stringtools/index.json 82ms
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.net.stringtools/17.14.28/microsoft.net.stringtools.17.14.28.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/microsoft.net.stringtools/17.7.2/microsoft.net.stringtools.17.7.2.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/system.configuration.configurationmanager/index.json
+info :   GET https://api.nuget.org/v3-flatcontainer/system.security.permissions/7.0.0/system.security.permissions.7.0.0.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/system.reflection.metadataloadcontext/index.json
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.net.stringtools/17.7.2/microsoft.net.stringtools.17.7.2.nupkg 25ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.configuration.configurationmanager/index.json 27ms
+info :   OK https://api.nuget.org/v3-flatcontainer/microsoft.net.stringtools/17.14.28/microsoft.net.stringtools.17.14.28.nupkg 30ms
+info :   GET https://api.nuget.org/v3-flatcontainer/system.configuration.configurationmanager/7.0.0/system.configuration.configurationmanager.7.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/system.security.permissions/7.0.0/system.security.permissions.7.0.0.nupkg 38ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.formats.nrbf/index.json 132ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.reflection.metadataloadcontext/index.json 47ms
+info :   GET https://api.nuget.org/v3-flatcontainer/system.formats.nrbf/9.0.0/system.formats.nrbf.9.0.0.nupkg
+info :   GET https://api.nuget.org/v3-flatcontainer/system.reflection.metadataloadcontext/7.0.0/system.reflection.metadataloadcontext.7.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/system.reflection.metadataloadcontext/7.0.0/system.reflection.metadataloadcontext.7.0.0.nupkg 31ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.formats.nrbf/9.0.0/system.formats.nrbf.9.0.0.nupkg 33ms
+info :   OK https://api.nuget.org/v3-flatcontainer/system.configuration.configurationmanager/7.0.0/system.configuration.configurationmanager.7.0.0.nupkg 55ms
+info :   GET https://api.nuget.org/v3-flatcontainer/system.security.cryptography.pkcs/7.0.0/system.security.cryptography.pkcs.7.0.0.nupkg
+info :   OK https://api.nuget.org/v3-flatcontainer/system.security.cryptography.pkcs/7.0.0/system.security.cryptography.pkcs.7.0.0.nupkg 21ms
+info : Installed System.Windows.Extensions 9.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\system.windows.extensions\9.0.0 with content hash U9msthvnH2Fsw7xwAvIhNHOdnIjOQTwOc8Vd0oGOsiRcGMGoBFlUD6qtYawRUoQdKH9ysxesZ9juFElt1Jw/7A==.
+info : Installed Microsoft.Extensions.Primitives 9.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.extensions.primitives\9.0.0 with content hash N3qEBzmLMYiASUlKxxFIISP4AiwuPTHF5uCh+2CWSwwzAJiIYx0kBJsS30cp1nvhSySFAVi30jecD307jV+8Kg==.
+info : Installed System.Resources.Extensions 9.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\system.resources.extensions\9.0.0 with content hash tvhuT1D2OwPROdL1kRWtaTJliQo0WdyhvwDpd8RM997G7m3Hya5nhbYhNTS75x6Vu+ypSOgL5qxDCn8IROtCxw==.
+info : Installed Microsoft.EntityFrameworkCore.Design 10.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.entityframeworkcore.design\10.0.0 with content hash R7BeFniEpBrHw8kKVtWiMG4PRAwJ4K1RZoQWB32Ak8ws3uvYH98DVp9Y2UBUgbwY5lR9wPlrxp7P3GGDQ7LUSQ==.
+info : Installed System.Security.Permissions 7.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\system.security.permissions\7.0.0 with content hash Vmp0iRmCEno9BWiskOW5pxJ3d9n+jUqKxvX4GhLwFhnQaySZmBN2FuC0N5gjFHgyFMUjC5sfIJ8KZfoJwkcMmA==.
+info : Installed System.CodeDom 7.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\system.codedom\7.0.0 with content hash GLltyqEsE5/3IE+zYRP5sNa1l44qKl9v+bfdMcwg+M9qnQf47wK3H0SUR/T+3N4JEQXF3vV4CSuuo0rsg+nq2A==.
+info : Installed System.Reflection.MetadataLoadContext 7.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\system.reflection.metadataloadcontext\7.0.0 with content hash z9PvtMJra5hK8n+g0wmPtaG7HQRZpTmIPRw5Z0LEemlcdQMHuTD5D7OAY/fZuuz1L9db++QOcDF0gJTLpbMtZQ==.
+info : Installed System.Security.Cryptography.Xml 7.0.1 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\system.security.cryptography.xml\7.0.1 with content hash MCxBCtH0GrDuvU63ZODwQHQZPchb24pUAX3MfZ6b13qg246ZD10PRdOvay8C9HBPfCXkymUNwFPEegud7ax2zg==.
+info : Installed Microsoft.NET.StringTools 17.7.2 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.net.stringtools\17.7.2 with content hash GDm2qPXJeWR4FSwY90zYZ+Wd0CN4FE+Nu2F57Vu8avatMzNQxV9WaVEBZFKbT4JLhNcXKc0CKBO50oVoRJR5BQ==.
+info : Installed System.Configuration.ConfigurationManager 7.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\system.configuration.configurationmanager\7.0.0 with content hash WvRUdlL1lB0dTRZSs5XcQOd5q9MYNk90GkbmRmiCvRHThWiojkpGqWdmEDJdXyHbxG/BhE5hmVbMfRLXW9FJVA==.
+info : Installed Microsoft.Build.Framework 17.14.28 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.build.framework\17.14.28 with content hash wRcyTzGV0LRAtFdrddtioh59Ky4/zbvyraP0cQkDzRSRkhgAQb0K88D/JNC6VHLIXanRi3mtV1jU0uQkBwmiVg==.
+info : Installed Microsoft.Build.Tasks.Core 17.7.2 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.build.tasks.core\17.7.2 with content hash CmI+mDQ44GWVv0mxFcGYlvek838kK3PgNvXPo/1/Q5/Tc97tajO611uZAj2wNfwJ1kjsCef2Mza4d+SVSyd3Mg==.
+info : Installed System.Security.Cryptography.Pkcs 7.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\system.security.cryptography.pkcs\7.0.0 with content hash mjUbEXkR6DYRef6dnEYKdfec9otcAkibExL+1f9hmbGlWIUyaCnS3Y3oGZEet38waXmuY1ORE8vgv4sgD5nMYg==.
+info : Installed Microsoft.Build 17.7.2 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.build\17.7.2 with content hash AmWnumxsMiRycFfE3kq/XnFFTAoPpCWl3UuiKQWCa5Z0+hBKVoiydzS2iXJGd3x+jry+qaTR9GzoezjV9NFT5A==.
+info : Installed System.Security.Cryptography.Pkcs 7.0.2 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\system.security.cryptography.pkcs\7.0.2 with content hash xhFNJOcQSWhpiVGLLBQYoxAltQSQVycMkwaX1z7I7oEdT9Wr0HzSM1yeAbfoHaERIYd5s6EpLSOLs2qMchSKlA==.
+info : Installed Microsoft.NET.StringTools 17.14.28 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.net.stringtools\17.14.28 with content hash DMIeWDlxe0Wz0DIhJZ2FMoGQAN2yrGZOi5jjFhRYHWR5ONd0CS6IpAHlRnA7uA/5BF+BADvgsETxW2XrPiFc1A==.
+info : Installed Microsoft.Build.Utilities.Core 17.7.2 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.build.utilities.core\17.7.2 with content hash soXfaIBW904uEP6WTDv7EbiT0vRfBdNIcqOOEOfyy27WEa8DaXVPQJYSlsDGycS7uTnYU8vlROJbbmlCTBL7hg==.
+info : Installed System.Security.Cryptography.Xml 9.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\system.security.cryptography.xml\9.0.0 with content hash GQZn5wFd+pyOfwWaCbqxG7trQ5ox01oR8kYgWflgtux4HiUNihGEgG2TktRWyH+9bw7NoEju1D41H/upwQeFQw==.
+info : Installed System.Security.Permissions 9.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\system.security.permissions\9.0.0 with content hash H2VFD4SFVxieywNxn9/epb63/IOcPPfA0WOtfkljzNfu7GCcHIBQNuwP6zGCEIi7Ci/oj8aLPUNK9sYImMFf4Q==.
+info : Installed System.CodeDom 9.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\system.codedom\9.0.0 with content hash oTE5IfuMoET8yaZP/vdvy9xO47guAv/rOhe4DODuFBN3ySprcQOlXqO3j+e/H/YpKKR5sglrxRaZ2HYOhNJrqA==.
+info : Installed Microsoft.Build.Tasks.Core 17.14.28 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.build.tasks.core\17.14.28 with content hash jk3O0tXp9QWPXhLJ7Pl8wm/eGtGgA1++vwHGWEmnwMU6eP//ghtcCUpQh9CQMwEKGDnH0aJf285V1s8yiSlKfQ==.
+info : Installed Microsoft.Extensions.Logging 9.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.extensions.logging\9.0.0 with content hash crjWyORoug0kK7RSNJBTeSE6VX8IQgLf3nUpTB9m62bPXp/tzbnOsnbe8TXEG0AASNaKZddnpHKw7fET8E++Pg==.
+info : Installed System.Security.Cryptography.Pkcs 9.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\system.security.cryptography.pkcs\9.0.0 with content hash 8tluJF8w9si+2yoHeL8rgVJS6lKvWomTDC8px65Z8MCzzdME5eaPtEQf4OfVGrAxB5fW93ncucy1+221O9EQaw==.
+info : Installed Microsoft.CodeAnalysis.CSharp.Workspaces 4.14.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.codeanalysis.csharp.workspaces\4.14.0 with content hash QkgCEM4qJo6gdtblXtNgHqtykS61fxW+820hx5JN6n9DD4mQtqNB+6fPeJ3GQWg6jkkGz6oG9yZq7H3Gf0zwYw==.
+info : Installed System.Diagnostics.EventLog 9.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\system.diagnostics.eventlog\9.0.0 with content hash qd01+AqPhbAG14KtdtIqFk+cxHQFZ/oqRSCoxU1F+Q6Kv0cl726sl7RzU9yLFGd4BUOKdN4XojXF0pQf/R6YeA==.
+info : Installed Microsoft.CodeAnalysis.Workspaces.Common 4.14.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.codeanalysis.workspaces.common\4.14.0 with content hash wNVK9JrqjqDC/WgBUFV6henDfrW87NPfo98nzah/+M/G1D6sBOPtXwqce3UQNn+6AjTnmkHYN1WV9XmTlPemTw==.
+info : Installed Microsoft.Extensions.Options 9.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.extensions.options\9.0.0 with content hash y2146b3jrPI3Q0lokKXdKLpmXqakYbDIPDV6r3M8SqvSf45WwOTzkyfDpxnZXJsJQEpAsAqjUq5Pu8RCJMjubg==.
+info : Installed Microsoft.Build.Framework 17.7.2 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.build.framework\17.7.2 with content hash F+SglYQv6ij5RK4Bmd1X4q01E2ry4M8/huTIZ/1Vk7ZoxdT2J3vmV23cnJZsA/ZLunOTv3B905TU5J1eFmWNPw==.
+info : Installed Microsoft.Extensions.DependencyInjection 9.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.extensions.dependencyinjection\9.0.0 with content hash MCPrg7v3QgNMr0vX4vzRXvkNGgLg8vKWX0nKCWUxu2uPyMsaRgiRc1tHBnbTcfJMhMKj2slE/j2M9oGkd25DNw==.
+info : Installed System.Formats.Nrbf 9.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\system.formats.nrbf\9.0.0 with content hash F/6tNE+ckmdFeSQAyQo26bQOqfPFKEfZcuqnp4kBE6/7jP26diP+QTHCJJ6vpEfaY6bLy+hBLiIQUSxSmNwLkA==.
+info : Installed Microsoft.Build.Utilities.Core 17.14.28 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.build.utilities.core\17.14.28 with content hash rhSdPo8QfLXXWM+rY0x0z1G4KK4ZhMoIbHROyDj8MUBFab9nvHR0NaMnjzOgXldhmD2zi2ir8d6xCatNzlhF5g==.
+info : Installed Microsoft.CodeAnalysis.Workspaces.MSBuild 4.14.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.codeanalysis.workspaces.msbuild\4.14.0 with content hash YU7Sguzm1Cuhi2U6S0DRKcVpqAdBd2QmatpyE0KqYMJogJ9E27KHOWGUzAOjsyjAM7sNaUk+a8VPz24knDseFw==.
+info : Installed Microsoft.Extensions.Logging.Abstractions 9.0.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.extensions.logging.abstractions\9.0.0 with content hash g0UfujELzlLbHoVG8kPKVBaW470Ewi+jnptGS9KUi6jcb+k2StujtK3m26DFSGGwQ/+bVgZfsWqNzlP6YOejvw==.
+info : Installed Microsoft.CodeAnalysis.CSharp 4.14.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.codeanalysis.csharp\4.14.0 with content hash 568a6wcTivauIhbeWcCwfWwIn7UV7MeHEBvFB2uzGIpM2OhJ4eM/FZ8KS0yhPoNxnSpjGzz7x7CIjTxhslojQA==.
+info : Installed Microsoft.CodeAnalysis.Common 4.14.0 from https://api.nuget.org/v3/index.json to C:\Users\marcu\.nuget\packages\microsoft.codeanalysis.common\4.14.0 with content hash PC3tuwZYnC+idaPuoC/AZpEdwrtX7qFpmnrfQkgobGIWiYmGi5MCRtl5mx6QrfMGQpK78X2lfIEoZDLg/qnuHg==.
+info :   CACHE https://api.nuget.org/v3/vulnerabilities/index.json
+info :   CACHE https://api.nuget.org/v3-vulnerabilities/2026.06.26.23.58.15/vulnerability.base.json
+info :   CACHE https://api.nuget.org/v3-vulnerabilities/2026.06.26.23.58.15/2026.06.27.11.58.17/vulnerability.update.json
+warn : NU1903: Package 'SQLitePCLRaw.lib.e_sqlite3' 2.1.11 has a known high severity vulnerability, https://github.com/advisories/GHSA-2m69-gcr7-jv3q
+warn : NU1903: Package 'System.Security.Cryptography.Xml' 9.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-37gx-xxp4-5rgx
+warn : NU1903: Package 'System.Security.Cryptography.Xml' 9.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-w3x6-4m5h-cxqf
+info : Package 'Microsoft.EntityFrameworkCore.Design' is compatible with all the specified frameworks in project 'src/Infrastructure/ImagineStories.Infrastructure.csproj'.
+info : PackageReference for package 'Microsoft.EntityFrameworkCore.Design' version '10.0.0' added to file 'C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj'.
+info : Generating MSBuild file C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\obj\ImagineStories.Infrastructure.csproj.nuget.g.props.
+info : Generating MSBuild file C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\obj\ImagineStories.Infrastructure.csproj.nuget.g.targets.
+info : Writing assets file to disk. Path: C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\obj\project.assets.json
+log  : Restored C:\Users\marcu\Desktop\Imagine-stories\backend\src\Infrastructure\ImagineStories.Infrastructure.csproj (in 5,54 sec).
+info : X.509 certificate chain validation will use the default trust store selected by .NET for code signing.
+info : X.509 certificate chain validation will use the default trust store selected by .NET for timestamping.
+info : Adding PackageReference for package 'Microsoft.EntityFrameworkCore.Design' into project 'src/Api/ImagineStories.Api.csproj'.
+info : Restoring packages for C:\Users\marcu\Desktop\Imagine-stories\backend\src\Api\ImagineStories.Api.csproj...
+info :   CACHE https://api.nuget.org/v3/vulnerabilities/index.json
+info :   CACHE https://api.nuget.org/v3-vulnerabilities/2026.06.26.23.58.15/vulnerability.base.json
+info :   CACHE https://api.nuget.org/v3-vulnerabilities/2026.06.26.23.58.15/2026.06.27.11.58.17/vulnerability.update.json
+warn : NU1903: Package 'SQLitePCLRaw.lib.e_sqlite3' 2.1.11 has a known high severity vulnerability, https://github.com/advisories/GHSA-2m69-gcr7-jv3q
+info : Package 'Microsoft.EntityFrameworkCore.Design' is compatible with all the specified frameworks in project 'src/Api/ImagineStories.Api.csproj'.
+info : PackageReference for package 'Microsoft.EntityFrameworkCore.Design' version '10.0.0' added to file 'C:\Users\marcu\Desktop\Imagine-stories\backend\src\Api\ImagineStories.Api.csproj'.
+info : Generating MSBuild file C:\Users\marcu\Desktop\Imagine-stories\backend\src\Api\obj\ImagineStories.Api.csproj.nuget.g.props.
+info : Generating MSBuild file C:\Users\marcu\Desktop\Imagine-stories\backend\src\Api\obj\ImagineStories.Api.csproj.nuget.g.targets.
+info : Writing assets file to disk. Path: C:\Users\marcu\Desktop\Imagine-stories\backend\src\Api\obj\project.assets.json
+log  : Restored C:\Users\marcu\Desktop\Imagine-stories\backend\src\Api\ImagineStories.Api.csproj (in 301 ms).
